@@ -1,0 +1,76 @@
+{
+  "tool": "SwitchSniper ENEX to Obsidian",
+  "version": 1,
+  "note_count": 3,
+  "attachment_count": 2,
+  "warning_count": 0,
+  "checkbox_count": 3,
+  "checked_checkbox_count": 2,
+  "empty_note_count": 0,
+  "evernote_internal_link_count": 0,
+  "sources": [
+    {
+      "source": "Clients@@@Acme.enex",
+      "notebook": "Clients/Acme",
+      "notes": 2,
+      "attachments": 2,
+      "warnings": 0
+    },
+    {
+      "source": "Personal.enex",
+      "notebook": "Personal",
+      "notes": 1,
+      "attachments": 0,
+      "warnings": 0
+    }
+  ],
+  "notes": [
+    {
+      "title": "Acme migration plan",
+      "output": "Clients/Acme/Acme migration plan.md",
+      "tags": [
+        "client/acme",
+        "migration"
+      ],
+      "attachments": 1,
+      "warnings": [],
+      "checkboxes": 2,
+      "checked_checkboxes": 1,
+      "empty": false,
+      "evernote_internal_links": 0,
+      "source_sha256": "8173cfe61b92668634bf6652d053093c159de8531c720ede43a164c739d83f84",
+      "output_sha256": "f56138c825991c79b89ca61444faf1f8193d50a74c360e1d8eed24f880c9e7b6"
+    },
+    {
+      "title": "Supplier handoff",
+      "output": "Clients/Acme/Supplier handoff.md",
+      "tags": [
+        "operations"
+      ],
+      "attachments": 1,
+      "warnings": [],
+      "checkboxes": 0,
+      "checked_checkboxes": 0,
+      "empty": false,
+      "evernote_internal_links": 0,
+      "source_sha256": "21b46633d6802771ba786135228f67e19dba0afec8ae6b6c8565d2137f8706cc",
+      "output_sha256": "3192058354fa59d68663d79bf03c2fdf5c89152253ae513c525f540b364dc348"
+    },
+    {
+      "title": "My exit checklist",
+      "output": "Personal/My exit checklist.md",
+      "tags": [
+        "personal",
+        "exit-plan"
+      ],
+      "attachments": 0,
+      "warnings": [],
+      "checkboxes": 1,
+      "checked_checkboxes": 1,
+      "empty": false,
+      "evernote_internal_links": 0,
+      "source_sha256": "a4c6c560d941744b8c935e2a539218040958aedc757a8175071eeb5e6b561bcb",
+      "output_sha256": "a3484a003a40476fc7b00e2031549a74d5fecea3c7d74c4b285029c0219ab449"
+    }
+  ]
+}

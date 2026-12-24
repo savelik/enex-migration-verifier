@@ -1,0 +1,14 @@
+SWITCHSNIPER — SYNTHETIC ESCAPE DEMO
+
+This is a demonstration vault, not a customer result.
+
+1. Open Obsidian.
+2. Choose "Open folder as vault" and select this EscapeDemo folder.
+3. Start with Clients/Acme/Acme migration plan.md.
+4. Open Personal/My exit checklist.md.
+5. Check that the image/text attachments resolve from the assets folder.
+6. Read manifest.json and verification.json.
+
+Demo checks: 3 notes, 2 attachments, 3/3 checkboxes preserved, both checked states preserved, 0 empty notes, 0 internal links, 0 duplicate groups, structural PASS.
+
+The source files are synthetic ENEX exports in sample/input/. No real personal notes are included. Structural verification PASS means the expected notes/attachments/checkboxes are present and links resolve. REVIEW means a human must resolve or disclose exceptions. It does not replace visual inspection of a real migration.

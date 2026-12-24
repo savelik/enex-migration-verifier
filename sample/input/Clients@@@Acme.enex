@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE en-export SYSTEM "http://xml.evernote.com/pub/evernote-export4.dtd">
+<en-export export-date="20261224T120000Z" application="Evernote" version="10.0">
+  <note>
+    <title>Acme migration plan</title>
+    <content><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE en-note SYSTEM "http://xml.evernote.com/pub/enml2.dtd">
+<en-note>
+  <div><b>Decision:</b> move the archive to local Markdown.</div>
+  <div><br/></div>
+  <div><en-todo checked="true"/> Export every notebook</div>
+  <div><en-todo checked="false"/> Verify attachments and tags</div>
+  <div><br/></div>
+  <div>Read the <a href="https://obsidian.md/help/import/evernote">official import guide</a>.</div>
+  <div><br/></div>
+  <div>Reference image:</div>
+  <en-media hash="e44e7ecfec99356632c13cd3eaa3e250" type="image/png"/>
+</en-note>]]></content>
+    <created>20261101T101500Z</created>
+    <updated>20261220T093000Z</updated>
+    <tag>client/acme</tag>
+    <tag>migration</tag>
+    <resource>
+      <data encoding="base64">iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNk+A8AAQUBAScY42YAAAAASUVORK5CYII=</data>
+      <mime>image/png</mime>
+      <resource-attributes><file-name>reference.png</file-name></resource-attributes>
+    </resource>
+  </note>
+  <note>
+    <title>Supplier handoff</title>
+    <content><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE en-note SYSTEM "http://xml.evernote.com/pub/enml2.dtd">
+<en-note>
+  <div><i>Attachment survives the move.</i></div>
+  <div><en-media hash="84f464b1108d016495381a463716069b" type="text/plain"/></div>
+</en-note>]]></content>
+    <created>20261102T111500Z</created>
+    <updated>20261102T111500Z</updated>
+    <tag>operations</tag>
+    <resource>
+      <data encoding="base64">U3VwcGxpZXI6IEV4YW1wbGUgQ29ycCBBY2NvdW50IE1hbmFnZXIK</data>
+      <mime>text/plain</mime>
+      <resource-attributes><file-name>supplier.txt</file-name></resource-attributes>
+    </resource>
+  </note>
+</en-export>
